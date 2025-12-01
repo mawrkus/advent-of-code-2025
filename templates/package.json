@@ -1,0 +1,24 @@
+{
+  "name": "advent-of-code-{year}",
+  "version": "1.0.0",
+  "description": "My JavaScript solutions for the [Advent of Code {year}](https://adventofcode.com/{year}) programming puzzles.",
+  "type": "module",
+  "scripts": {
+    "start:day": "node scripts/start-day.js",
+    "add:star": "node scripts/add-star.js",
+    "continue:day": "node scripts/continue-day.js",
+    "dev": "node --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mawrkus/advent-of-code-{year}.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/mawrkus/advent-of-code-{year}/issues"
+  },
+  "homepage": "https://github.com/mawrkus/advent-of-code-{year}#readme",
+  "dependencies": {}
+}
