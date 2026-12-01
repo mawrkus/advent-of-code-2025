@@ -7,7 +7,7 @@
     "start:day": "node scripts/start-day.js",
     "add:star": "node scripts/add-star.js",
     "continue:day": "node scripts/continue-day.js",
-    "dev": "node --watch"
+    "dev": "node --trace-uncaught --watch"
   },
   "repository": {
     "type": "git",

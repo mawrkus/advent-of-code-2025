@@ -1,20 +1,20 @@
-import fs from "fs";
-import path from "path";
+import fs from 'fs';
+import path from 'path';
 
-import { parseDayNumber } from "./helpers/parseDayNumber.js";
+import { parseDayNumber } from './helpers/parseDayNumber.js';
 
 addStar(parseDayNumber());
 
-console.log("Yes!! 🎉\n");
+console.log('Yes!! 🎉\n');
 
 function addStar(dayNumber) {
-  const readmePath = path.join(process.cwd(), "README.md");
-  const readmeContent = fs.readFileSync(readmePath, { encoding: "utf-8" });
+  const readmePath = path.join(process.cwd(), 'README.md');
+  const readmeContent = fs.readFileSync(readmePath, { encoding: 'utf-8' });
 
   const newReadmeContent = readmeContent.replace(
     new RegExp(`(Day ${dayNumber}:.[^🧠\n]+)(🧠)`),
-    "$1⭐"
+    '$1⭐'
   );
 
-  fs.writeFileSync(readmePath, newReadmeContent, { encoding: "utf-8" });
+  fs.writeFileSync(readmePath, newReadmeContent, { encoding: 'utf-8' });
 }

@@ -10,7 +10,7 @@ const dayFolderPath = createDayFolder(dayNumber);
 
 fetchPuzzle(dayNumber, 1)
   .then((puzzleInfo) => buildFilesForTheDay(dayFolderPath, puzzleInfo))
-  .then(() => console.log('Good luck for part one! :D\n'));
+  .then(() => console.log('🎄Good luck for part one! :D\n'));
 
 function createDayFolder(rawDayNumber) {
   const dayNumber = rawDayNumber < 10 ? `0${rawDayNumber}` : rawDayNumber;

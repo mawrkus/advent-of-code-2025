@@ -11,7 +11,7 @@ const FETCH_OPTIONS = {
     'x-purpose':
       "fetching the puzzles description of the day to generate a nice README file for my creator's repo in GitHub",
     'x-thanks': 'thank you for building Advent of Code, I owe you my life!',
-    cookie: process.env.ADVENT_COOKIE,
+    'cookie': process.env.ADVENT_COOKIE,
   },
 };
 
